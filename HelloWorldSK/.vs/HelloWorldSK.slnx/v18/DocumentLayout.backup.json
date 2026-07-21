@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\source\\repos\\HelloWorldSK\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E36ED26A-11F5-8E64-5AC1-A2F6BB9CD6BA}|HelloWorldSK\\HelloWorldSK.csproj|c:\\users\\administrator\\source\\repos\\helloworldsk\\helloworldsk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E36ED26A-11F5-8E64-5AC1-A2F6BB9CD6BA}|HelloWorldSK\\HelloWorldSK.csproj|solutionrelative:helloworldsk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E36ED26A-11F5-8E64-5AC1-A2F6BB9CD6BA}|HelloWorldSK\\HelloWorldSK.csproj|c:\\users\\administrator\\source\\repos\\helloworldsk\\helloworldsk\\lightsplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E36ED26A-11F5-8E64-5AC1-A2F6BB9CD6BA}|HelloWorldSK\\HelloWorldSK.csproj|solutionrelative:helloworldsk\\lightsplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LightsPlugin.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\HelloWorldSK\\HelloWorldSK\\LightsPlugin.cs",
+              "RelativeDocumentMoniker": "HelloWorldSK\\LightsPlugin.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\HelloWorldSK\\HelloWorldSK\\LightsPlugin.cs",
+              "RelativeToolTip": "HelloWorldSK\\LightsPlugin.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T11:35:05.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\HelloWorldSK\\HelloWorldSK\\Program.cs",
+              "RelativeDocumentMoniker": "HelloWorldSK\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\HelloWorldSK\\HelloWorldSK\\Program.cs",
+              "RelativeToolTip": "HelloWorldSK\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T11:05:06.474Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
